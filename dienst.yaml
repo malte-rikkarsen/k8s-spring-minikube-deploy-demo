@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: spring-k8s-dienst
+
+spec:
+  selector:
+    app: spring-k8s
+
+  ports:
+    - protocol: "TCP"
+      port: 8080
+      targetPort: 8080
+
+  type: NodePort

@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: Spring-K8s-Minikube-Deploy-APP

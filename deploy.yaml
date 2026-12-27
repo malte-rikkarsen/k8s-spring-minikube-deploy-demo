@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: spring-k8s
+
+spec:
+  selector:
+    matchLabels:
+      app: spring-k8s
+
+  replicas: 2
+
+  template:
+    metadata:
+      labels:
+        app: spring-k8s
+
+    spec:
+      containers:
+        - name: spring-k8s
+          image: sprig-k8s-anw-cont:1.0
+
+          imagePullPolicy: IfNotPresent
+
+          env:
+            - name: SERVER_PORT
+              value: "8030"
+
+          ports:
+            - containerPort: 8030
