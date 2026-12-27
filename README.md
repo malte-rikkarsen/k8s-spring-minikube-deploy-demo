@@ -22,4 +22,5 @@ Path	Content
 /info	Short explanation of Kubernetes, Minikube and kubectl
 
 Technology: Maven builds the JAR file, the Dockerfile turns it into an image with Java 17, and Kubernetes runs it as a deployment that is accessible on port 8030 through a NodePort service.
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
